@@ -1,0 +1,68 @@
+<html>
+  <head>
+    <title>Drill 2: Working on Strings</title>
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        padding: 20px; background-color: rgb(142, 168, 146); margin-top: 100px;
+        
+      }
+      input, button {
+        margin-top: 10px;
+        padding: 8px;
+        display: block;
+      }
+      #output {
+        margin-top: 20px;
+        white-space: pre-wrap;
+        background: #f3f3f3;
+        padding: 15px;
+        border-radius: 5px;
+      }
+      #vine2{width: 105%; 
+        margin-top: -350px;
+        height: 400px;
+       
+
+      }
+
+      #SSH{background-color: rgb(44, 61, 47);
+        color: #f3f3f3;
+        border-radius: 2px;
+
+      }
+      #bodaay{ margin-top: -55px;
+
+      }
+
+    </style>
+  </head>
+  <body>
+    <img src="vine2.png"class="image-fluid" id="vine2" alt=" vines">
+   <div id="bodaay">
+    <h1><span id="SSH">📇String Showcase: </span>My Basic Info</h1>
+
+    <label for="name">Name:</label>
+    <input id="name" type="text" />
+
+    <label for="age">Age:</label>
+    <input id="age" type="number" />
+
+    <label for="school">School:</label>
+    <input id="school" type="text" />
+
+    <button id="submit-btn">Generate Message</button>
+    <br>
+    <div id="output"></div>
+
+    <py-config>
+      [[fetch]]
+      files = ["main.py"]
+    </py-config>
+
+    <script type="py" src="./main.py"></script>
+   </div>
+  </body>
+</html>
